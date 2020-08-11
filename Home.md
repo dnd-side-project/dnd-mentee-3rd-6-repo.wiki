@@ -10,3 +10,4 @@
 - [2주차 과제-설계, 세팅](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-6-docs/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)
 - [3주차 과제-이슈, 마일스톤](https://www.notion.so/3-6596c8823f074ea485a905f20b285f43)
 - [4주차 과제-브랜치, 커밋 메시지, 코딩 스타일 컨벤션](https://www.notion.so/4-0520776035a24769b7d9cdd8ba4e0187)
+- [5주차 과제-회고](https://www.notion.so/08-11-d1c311afaf4e423090764b46d90f490a)
