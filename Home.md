@@ -1,6 +1,7 @@
 ## 팀 소개
 - 이채윤: 백엔드. Spring Boot. 팀장.
-- 강서하: 백엔드. Spring Boot.
+- 안규진: 백엔드, Spring Boot.
+- 강서하: 프론트엔드, React
 - 임동욱: 프론트엔드. React
 - 서민준: 프론트엔드. React
 - 이예슬: 기획, 디자인
