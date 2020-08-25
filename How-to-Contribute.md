@@ -24,7 +24,7 @@ git commit -m "첫번째 수정"
 git pull upstream develop
 ```
 
-7. 이제 자신의 fork한 원격저장소로 Push를 합니다.
+7. 이제 자신의 fork한 원격저장소(origin)로 Push를 합니다.
 ```
 git push origin develop
 ```
