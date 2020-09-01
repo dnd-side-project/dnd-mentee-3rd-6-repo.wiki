@@ -10,7 +10,8 @@ git clone git@github.com:자신의계정명/dnd-mentee-3rd-6-repo.git
 
 4. 본 프로젝트의 Repository를 원격저장소 추가 합니다. 이름은 upstream으로 합니다. 참고로 내 계정에 fork한 원격저장소는 origin입니다.
 ```
-git remote add upstream git@github.com:dnd-mentee-3rd/dnd-mentee-3rd-6-repo.git
+git remote add upstream https://github.com/{유저명}/dnd-mentee-3rd-6-repo.git
+
 ```
 
 5. 수정작업을 하고 커밋을 합니다
